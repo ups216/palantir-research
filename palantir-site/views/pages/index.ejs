@@ -1,0 +1,128 @@
+<%- include('../partials/head') %>
+<%- include('../partials/header') %>
+<main>
+  <section class="hero">
+    <div class="container">
+      <span class="eyebrow">Palantir 技术调研专题</span>
+      <h1>系统拆解 Palantir：公司、产品、案例与相关技术</h1>
+      <p class="lead">本专题基于公开资料，系统性梳理 Palantir Technologies 的产品矩阵（Foundry / Gotham / Apollo / AIP / Warp Speed / Federal）、典型客户案例（空客、NHS、摩根士丹利），并以 Microsoft Fabric 为参照进行横向专题研究，覆盖非侵入式现代化、本体与知识图谱差异、以及替代方案选型。</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="/products/foundry">浏览 Palantir 产品 →</a>
+        <a class="btn btn-ghost" href="/cases">查看客户案例</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="container page">
+
+    <div class="meta-row">
+      <span class="tag accent">公开资料整理</span>
+      <span class="tag">产品 · 案例 · 专题</span>
+      <span class="tag">移动端友好</span>
+    </div>
+
+    <!-- 概览 -->
+    <h2 class="section-title">Palantir 是什么</h2>
+    <p class="section-sub">一句话：把分散数据编织成可决策行动的"本体化运营平台"。</p>
+
+    <div class="article">
+      <p class="lead-para">Palantir Technologies（NYSE: PLTR）成立于 2003 年，由 Peter Thiel、Alex Karp、Stephen Cohen 等人创办，总部位于美国丹佛。公司最初为美国情报与国防机构提供数据分析能力（代表产品 Gotham），随后将技术延伸至商业领域，推出面向企业的 <strong>Foundry</strong> 本体数据平台、用于持续交付与多云运营的 <strong>Apollo</strong>，以及面向大模型落地的 <strong>AIP</strong>（Artificial Intelligence Platform）。</p>
+
+      <p>Palantir 的核心理念是<strong>本体（Ontology）</strong>：不是把数据倒进数据湖就完事，而是用业务对象（产品、订单、设备、患者……）及其关系把组织"数字化建模"，使数据、逻辑、决策与行动在同一个语义层上闭环。这使其区别于传统 BI 与数据湖，更接近"运营型决策系统"。</p>
+
+      <div class="infobox note">
+        <h4>关键定位</h4>
+        <p style="margin:0">Palantir 不卖数据库，也不卖大模型；它卖的是<strong>"把数据 + 模型 + 业务流程编成一个可运行的本体"</strong>的平台与实施能力，按席位/消费计费（Foundry）或软件合同（Gotham）。</p>
+      </div>
+    </div>
+
+    <!-- 主题导航卡 -->
+    <h2 class="section-title">核心内容</h2>
+    <p class="section-sub">按主题分页，移动端可通过左上角汉堡菜单快速跳转。</p>
+
+    <h3 style="margin-top:1.4rem;">Palantir 产品</h3>
+    <div class="grid grid-3">
+      <a class="card" href="/products/foundry">
+        <span class="card-tag">运营平台</span>
+        <h3>Foundry</h3>
+        <p>本体驱动的数据集成、建模与运营平台，Palantir 商业线核心。</p>
+      </a>
+      <a class="card" href="/products/gotham">
+        <span class="card-tag">国防情报</span>
+        <h3>Gotham</h3>
+        <p>面向国防、情报、执法的全源数据融合与分析平台。</p>
+      </a>
+      <a class="card" href="/products/apollo">
+        <span class="card-tag">交付运营</span>
+        <h3>Apollo</h3>
+        <p>持续交付、多云与边缘 SaaS 运营，支撑 Foundry/Gotham 的部署。</p>
+      </a>
+      <a class="card" href="/products/aip">
+        <span class="card-tag">AI 平台</span>
+        <h3>AIP</h3>
+        <p>把 LLM 接入企业本体与业务流程，受控地落地大模型。</p>
+      </a>
+      <a class="card" href="/products/warp-speed">
+        <span class="card-tag">工业制造</span>
+        <h3>Warp Speed</h3>
+        <p>面向制造业的加速方案，非侵入式叠加于现有系统之上。</p>
+      </a>
+      <a class="card" href="/products/federal">
+        <span class="card-tag">政府国民级</span>
+        <h3>Federal</h3>
+        <p>面向美国政府与国民级部署的产品线与合规体系。</p>
+      </a>
+    </div>
+
+    <h3 style="margin-top:1.6rem;">专题研究</h3>
+    <div class="grid grid-3">
+      <a class="card" href="/microsoft-fabric">
+        <span class="card-tag">参照系</span>
+        <h3>Microsoft Fabric 专题</h3>
+        <p>微软统一数据平台深度拆解：OneLake、各工作负载、Copilot、治理。</p>
+      </a>
+      <a class="card" href="/topics/warp-speed">
+        <span class="card-tag">扩展解读</span>
+        <h3>Warp Speed：非侵入式现代化</h3>
+        <p>为何"不推倒重来"——在遗留系统之上叠加语义与运营层。</p>
+      </a>
+      <a class="card" href="/topics/ontology-vs-knowledge-graph">
+        <span class="card-tag">技术辨析</span>
+        <h3>知识图谱 vs 本体</h3>
+        <p>AWS / Azure / GCP 的知识图谱与 Palantir 本体，差异仅在 FDE？</p>
+      </a>
+    </div>
+
+    <h3 style="margin-top:1.6rem;">客户案例</h3>
+    <div class="grid grid-3">
+      <a class="card" href="/cases/airbus">
+        <span class="card-tag">航空制造</span>
+        <h3>空客 Airbus</h3>
+        <p>Foundry 串联供应链与制造，A350/A320 产能与持续改进。</p>
+      </a>
+      <a class="card" href="/cases/nhs">
+        <span class="card-tag">医疗公共</span>
+        <h3>NHS 英国国家医疗服务</h3>
+        <p>新冠应急到 Federated Data Platform，国家级医疗数据平台。</p>
+      </a>
+      <a class="card" href="/cases/morgan-stanley">
+        <span class="card-tag">金融服务</span>
+        <h3>摩根士丹利</h3>
+        <p>财富管理、反欺诈与合规场景下的 Foundry 落地。</p>
+      </a>
+    </div>
+    <p style="margin-top:14px;"><a href="/cases">查看案例索引 →</a></p>
+
+    <!-- 替代方案独立入口 -->
+    <div class="callout">
+      <div>
+        <span class="kicker">独立主题</span>
+        <h3 style="margin-top:4px;">Palantir 替代方案全景</h3>
+        <p>想知道"不选 Palantir 还能选什么"？Snowflake、Databricks、C3.ai、Microsoft Fabric、Alteryx 等横向对比与选型建议。</p>
+      </div>
+      <a class="btn btn-primary" href="/topics/alternatives">进入替代方案专题 →</a>
+    </div>
+
+  </div>
+</main>
+<%- include('../partials/footer') %>

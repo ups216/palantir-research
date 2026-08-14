@@ -1,0 +1,98 @@
+<%- include('../../partials/head') %>
+<%- include('../../partials/header') %>
+<main>
+  <div class="container page">
+    <nav class="breadcrumb"><a href="/">首页</a><span>›</span><a href="/cases">案例</a><span>›</span>NHS 英国国家医疗服务</nav>
+
+    <span class="kicker">案例 · 医疗公共</span>
+    <h1 style="margin:4px 0 6px;">NHS 英国国家医疗服务体系</h1>
+    <p class="lead-para" style="color:var(--text-dim); max-width:780px;">从 £1 应急合同到 £3.3 亿 7 年 FDP 合同——国家级医疗数据平台与疫苗 rollout。</p>
+    <div class="meta-row">
+      <span class="tag accent">Foundry</span>
+      <span class="tag">FDP</span>
+      <span class="tag">COVID-19</span>
+      <span class="tag">£3.3 亿 / 7 年</span>
+    </div>
+
+    <div class="toc">
+      <h4>本页内容</h4>
+      <ol>
+        <li><a href="#bg">背景</a></li>
+        <li><a href="#delivery">Palantir 交付了什么</a></li>
+        <li><a href="#impact">成效与影响</a></li>
+        <li><a href="#controversy">争议与最新动态</a></li>
+        <li><a href="#refs">参考资料</a></li>
+      </ol>
+    </div>
+
+    <article class="article">
+      <h2 id="bg">背景</h2>
+      <p>2020 年 3 月新冠疫情爆发时，NHS 需要协调 160+ 家医院信托（Trust）的床位、呼吸机、PPE、人员调配，但每家医院有独立的数据系统，互不互通。NHS 需要一个统一的数据平台用于应急响应。</p>
+
+      <h2 id="delivery">Palantir 交付了什么</h2>
+
+      <h3>1. NHS COVID-19 Data Store（2020 年 3 月）</h3>
+      <ul>
+        <li>2020 年 3 月 28 日，NHS 宣布建立 COVID-19 Data Store。</li>
+        <li>Palantir 以 <strong>£1（1 英镑）</strong>的象征性价格提供 Foundry 数据管理软件，作为前端平台。微软、亚马逊、谷歌、英国 AI 初创公司 Faculty 也参与建设。</li>
+        <li>Foundry 将分散数据"集成、清洗、协调"，建立"单一信息源（single source of truth）"。</li>
+        <li>NHS 可访问的健康记录包括：患者姓名、年龄、地址、健康状况、治疗、用药、过敏、检查、扫描、X 光结果、是否吸烟饮酒、住院与出院信息（个人可识别信息会被假名化或聚合后再共享）。</li>
+      </ul>
+
+      <h3>2. 合同延期（2020 年 7 月）</h3>
+      <ul>
+        <li>初始合同于 2020 年 6 月 11 日到期。</li>
+        <li>2020 年 7 月，NHS 将合同延期 4 个月，金额 <strong>£100 万（约 $130 万）</strong>。</li>
+        <li>延期合同要求 Palantir"打包"其工作，以便后续开放招标。</li>
+      </ul>
+
+      <h3>3. COVID-19 疫苗接种 rollout（2020-2021）</h3>
+      <p>Foundry 成为 NHS 历史上最大规模运营数据整合行动的核心工具。疫苗 rollout 期间，Foundry 提供"单一信息源"：从疫苗供应地点、谁已接种、接种率低在哪里——可被接种点、NHS England 总部（Skipton House）、唐宁街 10 号、卫生与社会关怀部同时看到同一版本数据。</p>
+
+      <h3>4. Federated Data Platform（FDP）合同（2023 年 11 月）</h3>
+      <ul>
+        <li>2023 年 11 月 21 日，NHS England 正式宣布将 <strong>7 年、最高 £3.3 亿英镑</strong>的 FDP 与相关服务合同授予由 Palantir 牵头的财团（含 Accenture、PwC、NECS、Carnall Farrar）。AWS 和 Microsoft 提供云服务。竞标对手包括 Oracle 和 IBM。</li>
+        <li><strong>首年投资至少 £2,560 万</strong>；7 年累计最高 £3.3 亿英镑。</li>
+        <li>中标后有 <strong>6 个月过渡期</strong>：供应商动员、平台启用、从原 National Data Platform 迁移。</li>
+        <li>FDP 五大用例：人群健康与个人洞察、护理协调、供应链、疫苗接种与免疫、择期手术恢复。</li>
+        <li>FDP 是"联邦式"的——每个组织有自己的平台版本，可与其他平台联邦协作。<strong>GP 数据不纳入国家版平台</strong>。</li>
+      </ul>
+
+      <h2 id="impact">成效与影响</h2>
+      <div class="table-wrap">
+      <table>
+        <tr><th>指标</th><th>数据</th></tr>
+        <tr><td>COVID-19 疫苗 rollout</td><td>被公认为"欧洲最成功的疫苗接种行动"（King's Fund 评价）</td></tr>
+        <tr><td>Chelsea and Westminster Hospital 等待名单</td><td>减少了 <strong>28%</strong>（通过 Foundry 部署的活动管理系统）</td></tr>
+        <tr><td>FDP 合同金额</td><td>7 年最高 <strong>£3.3 亿英镑</strong></td></tr>
+        <tr><td>Palantir 伦敦办公室员工</td><td>800+ 人</td></tr>
+      </table>
+      </div>
+      <blockquote>King's Fund 报告（2022）："Foundry has been a key tool in the NHS's biggest ever exercise in operational data integration … It provided, in the repeated words of a number of those interviewed, 'a single source of truth' for what was happening within the vaccine roll-out."</blockquote>
+      <blockquote>Alex Karp（Palantir CEO）2023 年："There is no more important institution in the UK than the NHS and we are humbled to have now been chosen to provide that software across England to help bring down waiting lists, improve patient care and reduce health inequalities."</blockquote>
+
+      <h2 id="controversy">争议与最新动态</h2>
+      <ul>
+        <li><strong>2020 年争议</strong>：OpenDemocracy 与 Foxglove 通过法律威胁迫使政府公开数据协议。批评者担忧 Palantir 以 £1 象征性价格换取 NHS 数据访问权，并担心其被授予 IP 权利、训练模型、商业化。</li>
+        <li><strong>2023 年争议</strong>：合同授予前，公民社会团体、患者协会、医生工会（BMA）等公开反对，担忧 Palantir 的国防/军事背景（CIA、FBI、美军客户）、数据主权与隐私问题。</li>
+        <li><strong>2026 年最新争议</strong>：2026 年 3-7 月，NHS England 悄然更新方法论页面，承认无法证明 FDP 旗舰平台的实际影响；英国政府开始审查这份 £3.3 亿英镑合同，NHS 正在权衡是否退出。此外，2026 年 5 月报道指出，NHS 同意设立"管理员"角色，允许非 NHS 员工"无限制访问"患者可识别信息，引发新一轮批评。部分临床/非临床工作人员开始抵制使用 FDP。</li>
+      </ul>
+      <div class="infobox warn">
+        <h4>客观看待</h4>
+        <p style="margin:0">NHS 案例同时展示了 Palantir 平台的运营整合能力，以及大型公共数据项目在隐私、主权、影响度量上的真实张力。本页同时呈现成效与争议，力求平衡。</p>
+      </div>
+
+      <h2 id="refs">参考资料</h2>
+      <div class="refs">
+        <ol>
+          <li><a href="https://www.digitalhealth.net/2023/11/nhs-england-awards-330m-federated-data-platform-contract-to-palantir/" target="_blank" rel="noopener">Digital Health News — FDP £3.3 亿合同授予 Palantir</a></li>
+          <li><a href="https://www.england.nhs.uk/long-read/federated-data-platform-update/" target="_blank" rel="noopener">NHS England 官方 FDP 更新</a></li>
+          <li><a href="https://blog.palantir.com/understanding-our-work-with-the-nhs-6d451beea022" target="_blank" rel="noopener">Palantir 博客 — Understanding our Work with the NHS</a></li>
+          <li><a href="https://www.cnbc.com/2020/06/08/palantir-nhs-covid-19-data.html" target="_blank" rel="noopener">CNBC — Palantir 以 £1 获得 NHS 患者数据访问权</a></li>
+          <li><a href="https://www.cnbc.com/2020/07/16/peter-thiel-palantir-nhs-deal.html" target="_blank" rel="noopener">CNBC — Palantir £100 万合同延期</a></li>
+        </ol>
+      </div>
+    </article>
+  </div>
+</main>
+<%- include('../../partials/footer') %>

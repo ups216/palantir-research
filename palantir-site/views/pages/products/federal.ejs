@@ -1,0 +1,87 @@
+<%- include('../../partials/head') %>
+<%- include('../../partials/header') %>
+<main>
+  <div class="container page">
+    <nav class="breadcrumb"><a href="/">首页</a><span>›</span><a href="/products/federal">Palantir 产品</a><span>›</span>Federal</nav>
+
+    <span class="kicker">Palantir · 政府国民级</span>
+    <h1 style="margin:4px 0 6px;">Federal / 国民级平台</h1>
+    <p class="lead-para" style="color:var(--text-dim); max-width:760px;">面向美国政府及盟国国家级机构的解决方案组合——在气隙、主权控制前提下交付 Gotham/Foundry/Apollo/AIP。</p>
+    <div class="meta-row">
+      <span class="tag accent">Sovereign AI</span>
+      <span class="tag">气隙 / IL6</span>
+      <span class="tag">J1-J9 本体</span>
+    </div>
+
+    <div class="toc">
+      <h4>本页内容</h4>
+      <ol>
+        <li><a href="#what">是什么</a></li>
+        <li><a href="#customers">目标客户与场景</a></li>
+        <li><a href="#arch">技术特性与架构</a></li>
+        <li><a href="#capabilities">主要能力</a></li>
+        <li><a href="#shots">界面截图参考</a></li>
+        <li><a href="#others">相关方案</a></li>
+        <li><a href="#refs">参考资料</a></li>
+      </ol>
+    </div>
+
+    <article class="article">
+      <h2 id="what">是什么</h2>
+      <p>"Federal / 国民级平台"并非单一产品，而是 Palantir 面向美国政府及盟国国家级机构（情报、国防、卫生、能源、应急）的解决方案组合与运营模式，核心是：在严格合规、气隙、主权控制的前提下，把 Gotham、Foundry、Apollo、AIP 与 TITAN、Maven Smart System、Army Vantage 等方案交付到国家级任务中，构成"主权 AI"（Sovereign AI）底座。</p>
+
+      <h2 id="customers">目标客户与场景</h2>
+      <ul>
+        <li><strong>客户</strong>：美国国防部及 CDAO、美国陆军（TITAN、Army Vantage）、美国海军/空军/太空军、美国情报界（CIA 等）、英国 NHS、英国皇家海军与陆军、乌克兰军方、以色列国防军、美国国土安全与执法机构、美国州与地方政府（疫苗分发、公共卫生监测）。</li>
+        <li><strong>场景</strong>：国家级情报融合、深度感知（deep sensing）、AI 武器系统、国防生产、疫苗分配（Tiberius）、灾害响应、人力管理、国防供应链与维护、财务/采购管理。</li>
+      </ul>
+
+      <h2 id="arch">技术特性与架构</h2>
+      <table>
+        <tr><th>能力</th><th>说明</th></tr>
+        <tr><td>气隙与高隔离 SaaS</td><td>通过 Apollo 在最严格的环境中提供 SaaS</td></tr>
+        <tr><td>IL6 合规</td><td>Apollo 满足美国影响等级 6（Impact Level 6）安全要求</td></tr>
+        <tr><td>J1-J9 数据本体</td><td>将国防各参谋部门数据汇聚为统一本体</td></tr>
+        <tr><td>多模态数据平面 + 边缘 AI</td><td>跨卫星、无人机、装甲车等 disconnected endpoint 的 AI 编排与传感器融合</td></tr>
+        <tr><td>DevSecOps 流水线</td><td>Apollo 持续交付、7×24 软件更新与配置管理（如 HMS PWLS）</td></tr>
+      </table>
+
+      <h2 id="capabilities">主要能力</h2>
+      <ul>
+        <li><strong>"Software is the weapons system"</strong>：软件即武器系统。</li>
+        <li>全谱系国防决策优势（intelligence / operations / logistics / personnel / finance / supply / space）。</li>
+        <li>跨军种、跨盟国互操作。</li>
+        <li>隐私与公民自由（P/CL）保护内建。</li>
+        <li>战术边缘 AI 推理与 sensor-to-shooter 闭环。</li>
+      </ul>
+
+      <h2 id="shots">界面截图参考</h2>
+      <figure class="shot">
+        <div class="frame"><img src="https://www.palantir.com/assets/xrfr7uokpv1b/4TxCPnews2j3Y4iLrAoON7/70a93e5f2e3558f33f5ec3636354c44f/per_management.jpg?quality=70&width=700&height=467&fit=crop" alt="Army Vantage 人力管理"></div>
+        <figcaption>Army Vantage / 人力管理场景。</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="frame"><img src="https://www.palantir.com/assets/xrfr7uokpv1b/79hNu3SlPa9soe24Z5zWhm/dd809f76c7db1be79fac0e1a67a1ad49/Personnel_and_merlin.jpg?quality=70&width=700&height=467&fit=crop" alt="财务/采购管理"></div>
+        <figcaption>Personnel &amp; Merlin 财务/采购管理。</figcaption>
+      </figure>
+
+      <h2 id="others">相关方案</h2>
+      <ul>
+        <li><strong>TITAN</strong>：美国陆军首个"AI 定义车辆"——新一代 AI/ML 赋能情报地面站，Palantir 作为"首个软件主承包商"。</li>
+        <li><strong>Maven Smart System</strong>：Project Maven 演化的战场 AI 智能系统，已部署于美军、北约与乌克兰前线。</li>
+        <li><strong>MetaConstellation</strong>：下一代空间域操作系统，提供 ISR 数据 fabric 与卫星集成。</li>
+        <li><strong>Tiberius</strong>：2020 年 COVID-19 疫苗分配跟踪平台（历史方案）。</li>
+      </ul>
+
+      <h2 id="refs">参考资料</h2>
+      <div class="refs">
+        <ol>
+          <li><a href="https://www.palantir.com/offerings/defense/" target="_blank" rel="noopener">Palantir Defense</a></li>
+          <li><a href="https://www.palantir.com/titan/" target="_blank" rel="noopener">Palantir TITAN</a></li>
+          <li><a href="https://www.palantir.com/uk/defence/" target="_blank" rel="noopener">Palantir UK Defence</a></li>
+        </ol>
+      </div>
+    </article>
+  </div>
+</main>
+<%- include('../../partials/footer') %>

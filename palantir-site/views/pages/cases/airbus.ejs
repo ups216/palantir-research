@@ -1,0 +1,255 @@
+<%- include('../../partials/head') %>
+<%- include('../../partials/header') %>
+<main>
+  <div class="container page">
+    <nav class="breadcrumb"><a href="/">首页</a><span>›</span><a href="/cases">案例</a><span>›</span>空客 Airbus</nav>
+
+    <span class="kicker">案例 · 航空制造</span>
+    <h1 style="margin:4px 0 6px;">空客 Airbus × Palantir</h1>
+    <p class="lead-para" style="color:var(--text-dim); max-width:820px;">从 A350 产能危机到 Skywise 成为航空业开放数据平台——本体论如何把"一颗螺丝、四个 ID"重新拴回同一个对象。</p>
+    <div class="meta-row">
+      <span class="tag accent">Foundry</span>
+      <span class="tag">Skywise</span>
+      <span class="tag">本体 / 数字孪生</span>
+      <span class="tag">生产 +33%</span>
+      <span class="tag">2015 至今</span>
+    </div>
+
+    <div class="toc">
+      <h4>本页内容</h4>
+      <ol>
+        <li><a href="#tl">合作时间线</a></li>
+        <li><a href="#bg">A350 产能危机</a></li>
+        <li><a href="#delivery">Palantir 交付了什么</a></li>
+        <li><a href="#tech">技术实现：本体如何建模</a></li>
+        <li><a href="#usecases">具体用例</a></li>
+        <li><a href="#impact">成效与影响</a></li>
+        <li><a href="#skywise">Skywise 平台深度</a></li>
+        <li><a href="#alliance">Digital Alliance 生态</a></li>
+        <li><a href="#quotes">关键引语</a></li>
+        <li><a href="#limits">争议与局限</a></li>
+        <li><a href="#refs">参考资料</a></li>
+      </ol>
+    </div>
+
+    <article class="article">
+
+      <h2 id="tl">合作时间线</h2>
+      <div class="table-wrap">
+      <table>
+        <tr><th>时间</th><th>事件</th></tr>
+        <tr><td>2015 年底</td><td>Palantir 前沿部署工程师（FDE）飞抵法国图卢兹，应对 A350 产能危机。5 名工程师驻场，每周 4 天与制造部门并肩工作</td></tr>
+        <tr><td>2015</td><td>A350 月产 3 架，目标 36 个月内拉到月产 10 架（2018 年达成）</td></tr>
+        <tr><td>2016 年 4 月</td><td>Marc Fontaine 被任命为 Airbus Group 数字转型官</td></tr>
+        <tr><td>2016</td><td>数据资产扩展到排程、供应链、财务等邻近工作流</td></tr>
+        <tr><td>2017 年 6 月</td><td>巴黎航展上空客与 Palantir 正式发布 <strong>Skywise</strong> 开放航空数据平台</td></tr>
+        <tr><td>2018</td><td>Fabrice Brégier 从空客退休，转任 Palantir France 主席（任至 2024 年）；A350 月产按计划达到 10 架</td></tr>
+        <tr><td>2019</td><td>成立 Digital Alliance for Aviation（空客 + Delta Tech Ops + GE Aerospace）</td></tr>
+        <tr><td>2021 年 10 月</td><td>easyJet 签署 Skywise 预测性维护协议</td></tr>
+        <tr><td>2024 年 10 月</td><td>Liebherr 加入 Digital Alliance；SFP+ 已覆盖约 40 家航司、约 1,500 架飞机；连接飞机约 11,600 架、140+ 航司</td></tr>
+        <tr><td>2025 年</td><td>Collins Aerospace 加入 Digital Alliance；预测性维护扩展至 A220 和 A350</td></tr>
+        <tr><td>2026 年 2 月</td><td>Palantir 与 Airbus 宣布多年战略合作续约；50,000+ 用户依赖 Skywise；承诺向主权云环境迁移</td></tr>
+        <tr><td>2026 年 4 月</td><td>Airbus 将 Navblue 与 Skywise 合并，成立全资子公司 Skywise（约 750 员工）；连接飞机 12,000+</td></tr>
+      </table>
+      </div>
+
+      <h2 id="bg">A350 产能危机</h2>
+      <h3>为何 ramp-up 困难</h3>
+      <ul>
+        <li>A350 由约 <strong>500 万个零件</strong>组成，由数百个团队在 <strong>4 国 8+ 工厂</strong>协作生产。</li>
+        <li>2015 年月产 3 架，要从单架量产加速到同时造 10 架时，复杂性指数级增长：零件短缺、品质问题、生产错误、沟通失败。</li>
+        <li>数百万美元成本超支，主要航空公司违约罚款风险达数亿美元；总装线每多停一分钟损失以万美元计。</li>
+      </ul>
+
+      <h3>"4 国 8 工厂"具体所指</h3>
+      <p>Palantir 官方表述为"four countries and more than eight plants"，结合空客 A350F 制造分布说明（与 A350 共用制造网络）：</p>
+      <div class="table-wrap">
+      <table>
+        <tr><th>国家</th><th>工厂与职责</th></tr>
+        <tr><td>法国</td><td>图卢兹（总装线 FAL）、Saint-Eloi（发动机吊架）；Airbus Atlantic：Saint-Nazaire、Rochefort（主起落架舱）、Nantes（中央翼盒/进气道）、Méaulte（前机身）、Montoir-de-Bretagne（机身装备与测试）</td></tr>
+        <tr><td>德国</td><td>Stade、Augsburg、Nordenham（前/后机身段）；Hamburg（机身段组装、垂尾 VTP、上翼蒙皮、货舱门结构）</td></tr>
+        <tr><td>英国</td><td>Filton（机翼工程、A350F gear beam）；Broughton（机翼制造，含 A350 碳纤维机翼）</td></tr>
+        <tr><td>西班牙</td><td>后机身、水平尾翼 HTP、下翼蒙皮、腹鳍、A350F 主甲板货舱门（4.3 米宽）</td></tr>
+      </table>
+      </div>
+
+      <h3>"25+ silos"——一颗螺丝、四个 ID</h3>
+      <p>生产数据散落在 <strong>25+ 个相互孤立的数据系统</strong>、超过 <strong>400 个不兼容的数据集</strong>中。被点名的孤岛系统包括：</p>
+      <div class="table-wrap">
+      <table>
+        <tr><th>系统</th><th>类型</th><th>同一颗螺丝的标识</th></tr>
+        <tr><td>SAP ECC</td><td>ERP</td><td>10 位物料码</td></tr>
+        <tr><td>Dassault Enovia / CATIA</td><td>PLM</td><td>CAD 装配节点 ID</td></tr>
+        <tr><td>Apriso MES</td><td>制造执行</td><td>工位指令编号</td></tr>
+        <tr><td>QMS / SAP PM / IoT 平台 / SCMS</td><td>质量 / 维护 / 传感 / 供应链</td><td>偏差报告号 / 维护工单 / 传感器流 / 供应商码</td></tr>
+      </table>
+      </div>
+      <blockquote>四个系统没有任何一个知道它们指向同一颗物理螺丝。工程师甚至需要靠 Excel 和电话确认一个机翼吊架（wing pylon）的到货状态。</blockquote>
+
+      <h2 id="delivery">Palantir 交付了什么</h2>
+      <h3>1. Foundry 平台部署（2015 年底）</h3>
+      <p>Palantir 不替换 ERP/CRM/MES/IoT，而是在它们之上"盖一层"——把外墙抹平、把信号接通，但承重结构不碰（被形容为"泥瓦工跟旧房子"的关系）。Foundry 整合了 25 个数据孤岛、400+ 不兼容数据集，为 A350 生产团队提供单一界面，用于规划指引与故障排障。为空客创建了 Foundry 的客制化版本，处理 PB 级数据。</p>
+
+      <h3>2. Skywise 开放数据平台（2017 年 6 月）</h3>
+      <p>2017 年 6 月 20 日巴黎航展上正式发布的开放航空数据平台，由空客航空专业知识与 Palantir 数据分析技术结合构建。单一接入点，把跨行业多源航空数据汇集到一个安全的、基于云的平台（物理托管在欧洲）。2026 年 4 月升级为 Airbus 全资子公司（合并 Navblue），约 750 员工，全球布局含加拿大、法国、印度、波兰、新加坡、泰国、英国、美国。</p>
+
+      <h3>3. 预测性维护与数字主线扩展</h3>
+      <p>合作延伸至预测性维修（Predictive Maintenance）：A350 每飞行架次产生高达 <strong>1 TB</strong> 传感器数据，Foundry 追踪数千个传感器回传的 PB 级数据，预判液压件等零件的疲劳时间。后扩展至财务、供应链、航班调度；2025 年预测性维护扩展至 A220 和 A350，2026 年起扩展至非空客飞机。</p>
+
+      <div class="infobox warn">
+        <h4>关于 Apollo 在空客</h4>
+        <p style="margin:0">公开资料中未检索到 Palantir Apollo 在空客工厂混合环境具体部署的直接证据。空客案例的公开报道主要聚焦于 Foundry 与本体论。本页对 Apollo 在空客的具体角色保持谨慎，不作展开。</p>
+      </div>
+
+      <h2 id="tech">技术实现：本体如何建模</h2>
+      <p>Palantir 在 Foundry 上为空客建立"物理实体的数字孪生"，核心是 <strong>本体（Ontology）</strong>——把散落在多个系统的同一个东西拼回去。</p>
+
+      <h3>对象（Objects）</h3>
+      <p>每架在产飞机是一个对象；它身上挂着的所有零件、工序、缺陷、特许、人员、排程，通过明确关系连接到这个对象。例如一台编号 <code>SN-8847</code> 的发动机，在 ERP 里有物料编码 X、在 MES 里有工位指令 Y、在 IoT 平台里是传感器流 Z——Foundry 把这些散落字段拴到一个对象实例上，并管理其生命周期（"安装在"关系断开、"入库"关系建立、"待检"关系出现）。</p>
+
+      <h3>关系（Relations）</h3>
+      <p>带类型、有约束、可触发动作。例如发动机循环次数 &gt; 20,000 时自动实例化"强制检修任务"，并通过"分配给"关系链到当前隶属的 MRO 组织——规则触发瞬间，维护工单已写进 SAP PM 模块待办队列。</p>
+
+      <h3>函数（Functions）与动作（Actions）</h3>
+      <ul>
+        <li><strong>函数</strong>：对应查询和计算（如查一个零件的全装机分布）。</li>
+        <li><strong>动作</strong>：对应会修改业务状态的操作（如签发一份特许放行）——规则校验、状态更新、审计日志、回写 SAP PM 与 MES 在同一事务中完成。</li>
+      </ul>
+      <div class="infobox note">
+        <h4>关键设计</h4>
+        <p style="margin:0">规则声明式地写在 Foundry 的 Ontology Manager 里——<strong>航空工程师而不是 Java 工程师可以改它</strong>。核心对象类型：飞机、零件、工位、班组、缺陷、特许放行、发动机、供应商、工单等。</p>
+      </div>
+
+      <h2 id="usecases">具体用例</h2>
+
+      <h3>① A350 生产排程优化</h3>
+      <p>Foundry 上线后，生产经理第一次能在一个屏幕上看到每架在产飞机的完整状态、当前在哪一站、还差哪些零件、哪些质量问题待审、特许审批拖在谁手上。质量决策不再靠拼凑信息，而是基于全局优先级直接做。</p>
+
+      <h3>② 零部件到货跟踪（机翼吊架）</h3>
+      <p>Foundry 把整条供应链建成"供应网络对象"，实时融合供应商在制品状态、物流 IoT 跟踪数据、主生产计划滚动排程。计划员能看到每个关键零件现在在哪里、处在生产流程哪一步、预计何时到、如果延迟会影响哪几架飞机的最终交付。关键结构件供应商 Premium Aerotec 通过 Skywise Dispatch 实践了这种模式。</p>
+
+      <h3>③ 预测性维护</h3>
+      <p>把原始时序数据封装成"飞机健康状态对象"：融合物理模型的语义表达（发动机性能衰减曲线基于 EGT 裕度趋势、机体结构疲劳热点基于飞行循环和载荷谱、预测性维护窗口与航班计划联动）。航司拿到的是"这架飞机未来 72 小时故障概率为 X%，建议在 Y 机场利用停场时间执行 Z 维护动作"。</p>
+
+      <h3>④ 质量缺陷管理</h3>
+      <p>某处铆接间隙超差时，系统自动关联：该零件 3D 数模（几何偏差）+ 历史特许库（相似案例与处置方案）+ 下游装配影响树（定位该零件已用于哪几架飞机的哪个站位）+ 自动核对适航符合性。原本要几小时的根因分析被压到分钟级；据 Palantir 早期披露，生产错误修复平均时间从 <strong>24 天缩短到 17 天</strong>。</p>
+
+      <h3>⑤ 财务/航班调度扩展</h3>
+      <p>2016 年数据资产扩展到排程、供应链和财务工作流。内部情报打通后，财务、供应链与航班调度变得可预测、可掌控——空客从被动接受供应链波动的制造商，进化成能主动调度全球资源的指挥部。</p>
+
+      <h2 id="impact">成效与影响</h2>
+      <div class="table-wrap">
+      <table>
+        <tr><th>指标</th><th>数值</th><th>口径/来源</th></tr>
+        <tr><td>A350 生产提速</td><td><strong>+33%</strong></td><td>Palantir 官方（使空客达成目标）</td></tr>
+        <tr><td>投资回正周期</td><td>数月内</td><td>Palantir 早期披露</td></tr>
+        <tr><td>生产错误修复时间</td><td>24 天 → 17 天</td><td>据 Palantir 早期披露（二手转述）</td></tr>
+        <tr><td>节省金额</td><td>数亿美元</td><td>二手转述</td></tr>
+        <tr><td>A350 月产达成</td><td>2018 年达到 10 架/月</td><td>按计划达成</td></tr>
+        <tr><td>连接飞机数</td><td>10,500+ / 约 11,600 / 12,000+</td><td>Palantir（较旧）/ Airbus 2024-10 / Airbus 2026-04</td></tr>
+        <tr><td>空客机队连接比例</td><td>49%</td><td>Palantir 官方</td></tr>
+        <tr><td>Skywise 用户数</td><td>25,000+ / 50,000+</td><td>Palantir（较旧）/ 2026-02 续约公告</td></tr>
+        <tr><td>SFP+ 客户</td><td>约 40 家航司、约 1,500 架飞机</td><td>Airbus 2024-10</td></tr>
+        <tr><td>航司客户数</td><td>约 140 家</td><td>2024 年底</td></tr>
+        <tr><td>easyJet 单月避免取消</td><td>2024-07：44 次；2024-08：35 次</td><td>Airbus 2024-10</td></tr>
+        <tr><td>easyJet 累计避免（2019-2025）</td><td>171 次重大延误、662 次小延误、1,343 次取消</td><td>第三方整理</td></tr>
+        <tr><td>easyJet 燃油节省</td><td>每架 A320 family 每年 8.1 吨</td><td>Airbus 2024-10</td></tr>
+        <tr><td>Allegiant Air</td><td>"每天少出一次以上的非计划停场（AOG）"</td><td>客户原话，Palantir 引用</td></tr>
+        <tr><td>行业潜在节省</td><td>2043 年商业航空年维护节省 40 亿美元</td><td>Airbus 2024-10</td></tr>
+      </table>
+      </div>
+
+      <figure class="shot">
+        <div class="frame"><img src="https://www.palantir.com/assets/xrfr7uokpv1b/6AxhzRql09pzOS3fDEUMkN/70fa9f4246d50b595196e1c71f9b4867/supply_chain_pic.jpg?quality=70&width=700&height=467&fit=crop" alt="Foundry 供应链可视化场景"></div>
+        <figcaption>Foundry 供应链可视化（Palantir 公开图示）。</figcaption>
+      </figure>
+
+      <h2 id="skywise">Skywise 平台深度</h2>
+      <h3>谁可以接入</h3>
+      <ul>
+        <li>空客客户（航空公司）、供应商、MRO 机构及其他合格组织（通过 w3.airbus.com 受控门户）。</li>
+      </ul>
+      <h3>"shared value"接入模式</h3>
+      <ul>
+        <li>航司若同意共享空客机队的运营数据，可<strong>免费接入 Skywise Core</strong>。</li>
+        <li>高级预测性维护（<strong>Skywise Predictive Maintenance</strong>）为付费订阅。</li>
+        <li>配套 <strong>FOMAX</strong> 机载数据采集/传输模块可改装到 A320、A330 机队——原 A320 只能记录约 400 个参数，配备 FOMAX 后约 <strong>24,000 个参数</strong>。</li>
+      </ul>
+      <h3>数据集</h3>
+      <p><strong>航司侧</strong>：工单、备件消耗、部件数据、飞机/机队构型、机载传感器数据、航班时刻表。<br><strong>传统共享（原本孤立）</strong>：运营中断历史、部件更换、飞行后报告、飞行员报告、飞机状态监控报告、完整机载数据、技术文档、服务通告（SBs）。</p>
+      <h3>签约航空公司（按公开报道时间）</h3>
+      <ul>
+        <li><strong>2017 早期采用者</strong>：Peach Aviation、easyJet、Emirates。</li>
+        <li><strong>2018-02 首批预测性维护付费订阅</strong>：AirAsia、Asiana Airlines、Etihad Airways。</li>
+        <li><strong>2018-02 新增 Skywise Core</strong>：Bangkok Airways、LATAM、WOW air（总数达 9 家）。</li>
+        <li><strong>到 2020</strong>：约 130 家航司；<strong>到 2024 底</strong>：约 140 家航司、约 11,600 架连接飞机。</li>
+      </ul>
+
+      <h2 id="alliance">Digital Alliance for Aviation 生态</h2>
+      <p>2019 年成立的独特合作生态，业内唯一此类联盟，平台由 Skywise 驱动：</p>
+      <ul>
+        <li><strong>2019 创始</strong>：Airbus + Delta Tech Ops（MRO）+ GE Aerospace（OEM）。</li>
+        <li><strong>2024-10</strong>：Liebherr 加入（空调、气动、飞控、起落架系统）。</li>
+        <li><strong>2025-04</strong>：Collins Aerospace 加入。</li>
+      </ul>
+      <div class="infobox tip">
+        <h4>竞争对手参照</h4>
+        <p style="margin:0">Lufthansa Technik <strong>Aviatar</strong>（MRO 领域走类似路径）、Siemens <strong>Xcelerator</strong>（PLM × IoT）、GE Digital <strong>Predix</strong>（已关闭独立业务）、Boeing <strong>AnalytX</strong>。值得注意的是，GE Aerospace 既是 Skywise 竞争者，也在 Digital Alliance 框架下与空客合作——既竞争又协作。</p>
+      </div>
+
+      <h2 id="quotes">关键引语</h2>
+      <blockquote>"Our relationship began with a focus on Airbus-internal operations – manufacturing, engineering, services – and we're expanding now to bring this same analytical acumen directly to airlines. The potential for collaboration between the world's top engineering firm, Airbus, its airline customers, and Palantir's software is unprecedented."<br><cite>— Alex Karp，Palantir CEO，2017-06 Skywise 发布会</cite></blockquote>
+
+      <blockquote>"Together with Palantir, we are already realising major business value from data previously hidden within our own operations... Airbus is convinced of its huge potential to bring value to our customers and industry partners, as the new 'beating heart of aviation'."<br><cite>— Marc Fontaine，Airbus 数字转型官，2017-06</cite></blockquote>
+
+      <blockquote>"The multi-year extension is a testament to the bold vision we share with Airbus—to reimagine the role of technology in civil aviation. Together, we will continue to deliver secure, AI-enabled capabilities with multiple LLMs that improve operational performance from manufacturing and supply chain to maintenance and flight operations."<br><cite>— Josh Harris，Palantir 执行副总裁，2026-02 续约公告</cite></blockquote>
+
+      <blockquote>"We are saving no less than one aircraft out of service per day, largely based on predictive alerting, but also in relation to expediency and heightened accuracy."<br><cite>— Allegiant Air 维护运营规划与分析总监</cite></blockquote>
+
+      <blockquote>"Utilising the data and insights from SFP+, easyJet was able to anticipate several system failures, which led to proactive action by our maintenance teams avoiding unscheduled failures."<br><cite>— Swaran Sidhu，easyJet 机队技术管理负责人</cite></blockquote>
+
+      <p style="color:var(--text-faint); font-size:.88rem;">注：另有"Tom Enders 称引入 Palantir 是其职业生涯最好的决定之一"的引语流传，但仅见诸二手整理，未找到空客官方或本人直接出处，本页不直接引用。</p>
+
+      <h2 id="limits">争议与局限</h2>
+      <h3>数据主权与欧洲依赖争议（2026）</h3>
+      <p>2026 年 8 月 POLITICO 报道，欧洲多国正寻求 Palantir 替代品。法国数字主权倡导者 Philippe Latombe："Palantir 的产品非常好且令人上瘾，就像可口可乐里的糖。" 法国 DGSI 选择 ChapsVision 而非 Palantir；西班牙政府指示国资公司阻止 Palantir 进入未来公共采购；北约转型最高司令承认联盟目前没有可与 Palantir 战场 AI 匹敌的替代品。<strong>但上述争议主要针对政府/情报/国防领域，空客商业制造合作在公开报道中未受直接影响，2026 年 2 月仍续签多年合同。</strong></p>
+
+      <h3>"语义锁定"争议</h3>
+      <p>航司运营数据一旦接入 Skywise 的语义框架，迁移到别的平台的成本会快速上升——不只是数据本身，还有数据格式、分析逻辑、业务流程。业内对这是"开放生态"还是"语义锁定"有不同看法。</p>
+
+      <h3>成本与可负担性</h3>
+      <p>Palantir 是全球最贵的企业软件之一，不公布标准价目；大型工业 OEM 客户年度账单可达亿美元级，FDE 驻场是有偿服务。空客 A350 几个月回正 ROI 是被反复引用的招牌案例，<strong>不是平均情况</strong>。</p>
+
+      <h3>实际使用深度的未披露</h3>
+      <p>Skywise 接入了一万多架飞机，但有多少航司在日常运营里真的把它当生产系统在用、而不是当成"又一个仪表盘"——这个数字 Palantir 和空客都没披露。easyJet 和 Allegiant 是被反复引用的明星案例，腰部航司实际使用模式公开信息有限。</p>
+
+      <h3>数据安全架构</h3>
+      <p>航司敏感数据放在自己的私有命名空间里，空客访问不到；行业通用对象（ATA 标准故障代码、规范化维护流程）放在共享本体层；算法模型下沉到航司本地执行，原始数据不出航司云，只回传脱敏后的分析结果——"模型下到数据这一边、数据不动"原则。</p>
+
+      <h2 id="refs">参考资料</h2>
+      <div class="refs">
+        <h4>一手官方</h4>
+        <ol>
+          <li><a href="https://www.palantir.com/impact/airbus/" target="_blank" rel="noopener">Palantir Impact — Airbus + Skywise（+33%、10,500+ 飞机、Allegiant 引语）</a></li>
+          <li><a href="https://www.palantir.com/assets/xrfr7uokpv1b/7uEHPTEM0MkKtBFcx2zh63/9d75da5b76439717ac95135b5012479e/Palantir-Airbus-Partnership_Overview.pdf" target="_blank" rel="noopener">Palantir-Airbus 合作概览 PDF</a></li>
+          <li><a href="https://www.airbus.com/en/newsroom/press-releases/2017-06-airbus-launches-skywise-aviations-open-data-platform" target="_blank" rel="noopener">空客 2017-06 Skywise 发布新闻稿（含 Karp、Fontaine 引语）</a></li>
+          <li><a href="https://www.aircraft.airbus.com/en/newsroom/news/2024-10-keeping-the-fleet-flying" target="_blank" rel="noopener">空客 2024-10 SFP+ 与 easyJet 案例（含 44/35 次取消、燃油 8.1 吨）</a></li>
+          <li><a href="https://www.airbus.com/en/newsroom/press-releases/2026-04-airbus-unveils-skywise-subsidiary-integrating-navblue-and-skywise-digital-services-solutions" target="_blank" rel="noopener">空客 2026-04 Skywise 子公司成立（750 员工、12,000+ 飞机）</a></li>
+          <li><a href="https://www.airbus.com/en/newsroom/stories/2026-07-where-is-the-a350f-built" target="_blank" rel="noopener">空客 2026-07 A350F 制造地点（4 国 8 工厂具体分布）</a></li>
+          <li><a href="https://www.airframer.com/news_story.html?release=99701" target="_blank" rel="noopener">2026-02 多年续约公告转载（50,000+ 用户、Josh Harris 引语、主权云）</a></li>
+          <li><a href="https://www.airbus.com/sites/g/files/jlcbta136/files/623de903e6f64297345ed4e9318e8ab3_E-Airbus-Skywise-and-easyJet.pdf" target="_blank" rel="noopener">easyJet Skywise 预测性维护协议 PDF（2021-10）</a></li>
+          <li><a href="https://www.skywise.com/en" target="_blank" rel="noopener">Skywise 官网</a></li>
+        </ol>
+        <h4>行业与第三方</h4>
+        <ol start="10">
+          <li><a href="https://www.aviation-defence-universe.com/airbus-open-aviation-data-platform-skywise/" target="_blank" rel="noopener">Aviation Defense Universe 2018-02 Skywise 航司清单（含 Fontaine 引语）</a></li>
+          <li><a href="https://www.flightglobal.com/airbus-begins-a350-ramp-up-towards-10-a-month/115481.article" target="_blank" rel="noopener">FlightGlobal 2014-12 A350 ramp-up 报道</a></li>
+          <li><a href="https://www.politico.com/newsletters/forecast/2026/08/04/europe-looks-to-kick-its-palantir-habit-01024302" target="_blank" rel="noopener">POLITICO 2026-08 欧洲 Palantir 主权争议</a></li>
+          <li><a href="https://mdnice.com/writing/8335995981a74b19a971529bbcd90e27" target="_blank" rel="noopener">mdnice 深度分析"一颗螺丝、四个 ID"（本体工程细节、Brégier 故事）</a></li>
+          <li><a href="https://www.sohu.com/a/969241697_122577436" target="_blank" rel="noopener">搜狐"图卢兹迷雾"案例叙述</a></li>
+        </ol>
+      </div>
+    </article>
+  </div>
+</main>
+<%- include('../../partials/footer') %>

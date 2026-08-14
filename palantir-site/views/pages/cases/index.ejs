@@ -1,0 +1,38 @@
+<%- include('../../partials/head') %>
+<%- include('../../partials/header') %>
+<main>
+  <div class="container page">
+    <nav class="breadcrumb"><a href="/">首页</a><span>›</span>案例</nav>
+
+    <span class="kicker">客户案例索引</span>
+    <h1 style="margin:4px 0 6px;">Palantir 客户案例</h1>
+    <p class="lead-para" style="color:var(--text-dim); max-width:780px;">选取航空制造、医疗公共、金融服务三个典型场景，拆解 Palantir 的落地方式与成效。</p>
+
+    <div class="grid grid-3" style="margin-top:24px;">
+      <a class="case-card" href="/cases/airbus">
+        <span class="card-tag">航空制造</span>
+        <h3>空客 Airbus</h3>
+        <p>Foundry 重构 A350 生产线数字孪生；Skywise 航空开放数据平台连接 10,500+ 架飞机。</p>
+        <div class="case-meta"><span class="tag accent">生产 +33%</span> <span class="tag">Skywise</span></div>
+      </a>
+      <a class="case-card" href="/cases/nhs">
+        <span class="card-tag">医疗公共</span>
+        <h3>NHS 英国国家医疗服务</h3>
+        <p>从 £1 应急合同到 £3.3 亿 7 年 FDP 合同——国家级医疗数据平台与疫苗 rollout。</p>
+        <div class="case-meta"><span class="tag accent">£3.3 亿 / 7 年</span> <span class="tag">FDP</span></div>
+      </a>
+      <a class="case-card" href="/cases/morgan-stanley">
+        <span class="card-tag">金融服务</span>
+        <h3>摩根士丹利</h3>
+        <p>公开资料中 Palantir-Morgan Stanley 客户证据较弱；本页如实说明并补充真实金融案例（摩根大通）作为对照。</p>
+        <div class="case-meta"><span class="tag">证据辨析</span> <span class="tag">JPM 对照</span></div>
+      </a>
+    </div>
+
+    <div class="infobox note" style="margin-top:28px;">
+      <h4>关于案例选取</h4>
+      <p style="margin:0">三个案例覆盖<strong>商业制造</strong>（空客）、<strong>政府公共</strong>（NHS）、<strong>金融服务</strong>（摩根士丹利/摩根大通）三类典型场景。所有内容基于公开资料整理，重要数字均注明出处；凡公开证据不足处均如实标注，不做编造。</p>
+    </div>
+  </div>
+</main>
+<%- include('../../partials/footer') %>

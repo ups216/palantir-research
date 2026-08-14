@@ -1,0 +1,73 @@
+<% const cp = typeof currentPath !== 'undefined' ? currentPath : '';
+   const isActive = (url) => url === '/' ? cp === '/' : cp.startsWith(url);
+   const hasActiveChild = (item) => item.children && item.children.some(c => isActive(c.url)); %>
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">◣</span>
+      <span class="brand-text">Palantir<em>调研</em></span>
+    </a>
+
+    <button class="hamburger" id="hamburger" aria-label="切换菜单" aria-expanded="false" aria-controls="mobileNav">
+      <span></span><span></span><span></span>
+    </button>
+
+    <!-- 桌面导航 -->
+    <nav class="nav-desktop" aria-label="主导航">
+      <ul class="nav-list">
+        <% nav.forEach(item => { %>
+          <% if (item.children) { %>
+            <li class="nav-item has-sub<%= hasActiveChild(item) ? ' active' : '' %>">
+              <button class="nav-link" aria-expanded="false">
+                <%= item.label %> <span class="caret" aria-hidden="true">▾</span>
+              </button>
+              <div class="dropdown">
+                <% item.children.forEach(sub => { %>
+                  <a class="dropdown-item<%= isActive(sub.url) ? ' active' : '' %>" href="<%= sub.url %>">
+                    <span class="di-title"><%= sub.label %></span>
+                    <% if (sub.desc) { %><span class="di-desc"><%= sub.desc %></span><% } %>
+                  </a>
+                <% }) %>
+              </div>
+            </li>
+          <% } else { %>
+            <li class="nav-item<%= isActive(item.url) ? ' active' : '' %>">
+              <a class="nav-link" href="<%= item.url %>"><%= item.label %></a>
+            </li>
+          <% } %>
+        <% }) %>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- 移动端遮罩 -->
+<div class="backdrop" id="backdrop" hidden></div>
+
+<!-- 移动端抽屉导航 -->
+<nav class="nav-mobile" id="mobileNav" aria-label="移动端导航">
+  <div class="mobile-head">
+    <span class="brand-text">Palantir<em>调研</em></span>
+    <button class="close-btn" id="closeNav" aria-label="关闭菜单">✕</button>
+  </div>
+  <ul class="mobile-list">
+    <% nav.forEach(item => { %>
+      <% if (item.children) { %>
+        <li class="mobile-item<%= hasActiveChild(item) ? ' open' : '' %>">
+          <button class="mobile-toggle">
+            <%= item.label %> <span class="caret">▾</span>
+          </button>
+          <ul class="mobile-sub">
+            <% item.children.forEach(sub => { %>
+              <li><a href="<%= sub.url %>" class="<%= isActive(sub.url) ? 'active' : '' %>"><%= sub.label %></a></li>
+            <% }) %>
+          </ul>
+        </li>
+      <% } else { %>
+        <li class="mobile-item">
+          <a href="<%= item.url %>" class="<%= isActive(item.url) ? 'active' : '' %>"><%= item.label %></a>
+        </li>
+      <% } %>
+    <% }) %>
+  </ul>
+</nav>

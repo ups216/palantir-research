@@ -1,0 +1,84 @@
+<%- include('../../partials/head') %>
+<%- include('../../partials/header') %>
+<main>
+  <div class="container page">
+    <nav class="breadcrumb"><a href="/">首页</a><span>›</span><a href="/products/foundry">Palantir 产品</a><span>›</span>Foundry</nav>
+
+    <span class="kicker">Palantir · 运营平台</span>
+    <h1 style="margin:4px 0 6px;">Foundry</h1>
+    <p class="lead-para" style="color:var(--text-dim); max-width:760px;">本体驱动的数据与运营平台——把分散数据编织成可决策、可执行、可审计的"组织数字孪生"。</p>
+    <div class="meta-row">
+      <span class="tag accent">Ontology 本体</span>
+      <span class="tag">数据集成</span>
+      <span class="tag">闭环运营</span>
+      <span class="tag">商业线核心</span>
+    </div>
+
+    <div class="toc">
+      <h4>本页内容</h4>
+      <ol>
+        <li><a href="#what">是什么</a></li>
+        <li><a href="#customers">目标客户与场景</a></li>
+        <li><a href="#arch">技术特性与架构</a></li>
+        <li><a href="#capabilities">主要能力</a></li>
+        <li><a href="#shots">界面截图参考</a></li>
+        <li><a href="#refs">参考资料</a></li>
+      </ol>
+    </div>
+
+    <article class="article">
+      <h2 id="what">是什么</h2>
+      <p>Palantir Foundry 是面向现代企业的"本体驱动的操作系统"（Ontology-Powered Operating System）。它通过 <strong>Foundry Ontology</strong> 这一语义层，将企业内部分散、异构的数据（ERP、CRM、传感器、文档、地理空间等）整合为统一的"对象、属性、链接、动作"模型，把数据与分析直接编织进日常运营决策，实现"闭环（closed-loop）"操作。</p>
+      <div class="infobox note">
+        <h4>一句话定位</h4>
+        <p style="margin:0">不是把数据倒进数据湖就完事，而是用业务对象把组织"数字化建模"，使数据、逻辑、决策与行动在同一个语义层上闭环。</p>
+      </div>
+
+      <h2 id="customers">目标客户与使用场景</h2>
+      <ul>
+        <li><strong>行业</strong>：金融服务与风险管理（反洗钱、营销优化）、医疗交付（医院运营、临床研究）、能源与公用事业、制造与工程、供应链、零售、航空、半导体、汽车等。</li>
+        <li><strong>典型客户</strong>：BP、Merck、Airbus、Swiss Re、Cardinal Health、Southern California Edison、Cleveland Clinic、Tampa General Hospital、Sonnedix、Jacobs、Trafigura、Castrol、Doosan Infracore、SOMPO；以及生态项目 Skywise（空客航空）、Athinia（半导体协作）、NCATS/N3C（医疗数据聚合）。</li>
+      </ul>
+
+      <h2 id="arch">关键技术特性与架构</h2>
+      <table>
+        <tr><th>能力</th><th>说明</th></tr>
+        <tr><td>Foundry Ontology（本体）</td><td>核心语义层，编码企业"数据 / 逻辑 / 动作 / 安全"四要素</td></tr>
+        <tr><td>数据集成</td><td>开源连接器 + Hyperauto 自动生成 ERP/CRM/SQL 管道；支持结构化、非结构化、IoT、地理空间、影像</td></tr>
+        <tr><td>Pipeline Builder</td><td>代码与无代码双模，"数据即代码"（git 风格分支、合并、变更管理）</td></tr>
+        <tr><td>数据治理</td><td>动态数据血缘、PBAC（基于目的的访问控制）、Marking、嵌入式数据健康检查</td></tr>
+        <tr><td>底层架构</td><td>Kubernetes 服务网格自动伸缩；Epoch 时序数据库；Spark SQL + Direct Read；REST/JDBC/ODBC 开放接口</td></tr>
+        <tr><td>多模态数据平面</td><td>可与现有数据湖、仓库、lakehouse、BI、数据科学环境互操作，不复制底层资产</td></tr>
+      </table>
+
+      <h2 id="capabilities">主要能力</h2>
+      <ul>
+        <li><strong>实时协作</strong>：数据、分析、运营团队在同一逻辑层协作。</li>
+        <li><strong>无重复</strong>：直接调用企业既有数据与模型，不破坏既有真相源。</li>
+        <li><strong>AI 工作流</strong>：在可伸缩架构上组合 AI 驱动的工作流，复用本体的对象、动作、流程。</li>
+        <li><strong>低代码开发</strong>：Ontology SDK / OSDK 构建运营应用与数字孪生。</li>
+      </ul>
+
+      <h2 id="shots">界面截图参考</h2>
+      <figure class="shot">
+        <div class="frame"><img src="https://www.palantir.com/assets/xrfr7uokpv1b/1uU8bON7qCXdV2ZZocy81A/aef7222a1a0dae01553d3ca96638717d/data_1.jpg?quality=70&width=700&height=492&fit=crop" alt="Foundry 国防场景 J1-J9 数据集成示意"></div>
+        <figcaption>Foundry 在国防场景的数据集成（英国国防部 J1-J9 数据本体）。</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="frame"><img src="https://www.palantir.com/assets/xrfr7uokpv1b/6AxhzRql09pzOS3fDEUMkN/70fa9f4246d50b595196e1c71f9b4867/supply_chain_pic.jpg?quality=70&width=700&height=467&fit=crop" alt="Foundry 供应链场景"></div>
+        <figcaption>Foundry 在供应链场景的应用。</figcaption>
+      </figure>
+
+      <h2 id="refs">参考资料</h2>
+      <div class="refs">
+        <ol>
+          <li><a href="https://www.palantir.com/platforms/foundry/" target="_blank" rel="noopener">Palantir Foundry 官方页面</a></li>
+          <li><a href="https://www.palantir.com/platforms/foundry/data-integration/" target="_blank" rel="noopener">Foundry Data Integration</a></li>
+          <li><a href="https://www.palantir.com/platforms/foundry/foundry-ontology/" target="_blank" rel="noopener">Foundry Ontology</a></li>
+          <li><a href="https://www.palantir.com/docs/" target="_blank" rel="noopener">Palantir 官方文档</a></li>
+        </ol>
+      </div>
+    </article>
+  </div>
+</main>
+<%- include('../../partials/footer') %>

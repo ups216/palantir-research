@@ -1,0 +1,85 @@
+<%- include('../../partials/head') %>
+<%- include('../../partials/header') %>
+<main>
+  <div class="container page">
+    <nav class="breadcrumb"><a href="/">首页</a><span>›</span><a href="/products/aip">Palantir 产品</a><span>›</span>AIP</nav>
+
+    <span class="kicker">Palantir · AI 平台</span>
+    <h1 style="margin:4px 0 6px;">AIP（Artificial Intelligence Platform）</h1>
+    <p class="lead-para" style="color:var(--text-dim); max-width:760px;">把大语言模型接入企业本体与业务流程——超越聊天，迈向"企业自治"。</p>
+    <div class="meta-row">
+      <span class="tag accent">LLM × 本体</span>
+      <span class="tag">Human-in-the-loop</span>
+      <span class="tag">Agent 编排</span>
+    </div>
+
+    <div class="toc">
+      <h4>本页内容</h4>
+      <ol>
+        <li><a href="#what">是什么</a></li>
+        <li><a href="#customers">目标客户与场景</a></li>
+        <li><a href="#arch">技术特性与架构</a></li>
+        <li><a href="#capabilities">主要能力</a></li>
+        <li><a href="#shots">界面截图参考</a></li>
+        <li><a href="#refs">参考资料</a></li>
+      </ol>
+    </div>
+
+    <article class="article">
+      <h2 id="what">是什么</h2>
+      <p>Palantir AIP（2023 年发布）是将大语言模型（LLM）与企业本体数据、业务逻辑、真实动作安全结合的"企业级 AI 平台"，定位为"超越聊天"（Beyond Chat）的"企业自治"（Enterprise Autonomy）。它让 AI 能在企业运营决策中提出、并被批准执行真实动作，同时人在环（human-in-the-loop）保持控制。</p>
+      <div class="infobox note">
+        <h4>核心范式</h4>
+        <p style="margin:0">AI 提议 → 人工审批 → 执行 → 留存可审计记录。动作（Action）是本体的一等公民。</p>
+      </div>
+
+      <h2 id="customers">目标客户与场景</h2>
+      <ul>
+        <li><strong>行业</strong>：公用事业与化工、制造、医疗、金融、零售、国防、航空等。</li>
+        <li><strong>场景</strong>：自动处理告警并提议解决方案、AI 工作流自动化、企业 AI 应用开发、智能体编排、文档分析、客服聊天机器人、生产计划与排程优化、营销 Next Best Offer。</li>
+        <li><strong>客户</strong>：Heineken、Wendy's Quality Supply Chain Co-op、Walgreens、Lowe's、AT&T、United Airlines、GE Aerospace、L3Harris、Panasonic Energy、Cummins、Eaton、HCA Healthcare、Tampa General Hospital、Parexel、Lennar、CPKC、Sompo Japan、CAZ Investments 等。</li>
+      </ul>
+
+      <h2 id="arch">技术特性与架构</h2>
+      <table>
+        <tr><th>组件</th><th>作用</th></tr>
+        <tr><td>Workflow Builder</td><td>面向"下一代 AI 构建者"的工作区，构建 AI Apps、Actions 与 Agents</td></tr>
+        <tr><td>Ontology SDK（OSDK）</td><td>以本体为后端，用 Python/Java/TS 编写 AI 应用，原生访问 AIP Logic 函数</td></tr>
+        <tr><td>Palantir MCP</td><td>把本体原语暴露给外部 AI IDE 与智能体作为 MCP 工具，可被外部 agent 安全调用</td></tr>
+        <tr><td>AIP Logic</td><td>无代码开发环境，构建 LLM 驱动的函数、提示与自动化</td></tr>
+        <tr><td>AIP Chatbot Studio（原 Agent Studio）</td><td>创建能操作本体数据与工具的聊天机器人</td></tr>
+        <tr><td>AIP Evals</td><td>端到端评估工具，保障 LLM 工作流在生产中的稳定性</td></tr>
+        <tr><td>AIP Threads / AIP Assist</td><td>拖拽文档与 LLM 交互；嵌入各核心应用的上下文感知助手</td></tr>
+      </table>
+
+      <h2 id="capabilities">主要能力</h2>
+      <ul>
+        <li><strong>Action-Driven Logic</strong>：AI 提议 → 人工审批 → 执行 → 可审计记录。</li>
+        <li><strong>AIP Now</strong>：一次点击安装数十种 AI 用例。</li>
+        <li>与 Foundry Ontology 共享语义、动作、安全框架，实现"安全默认"。</li>
+        <li><strong>Tools factory</strong>：将企业专长转化为人类与 agent 都可复用的工具。</li>
+        <li>支持多种 LLM（含自带模型与客户自带模型 BYOM）。</li>
+      </ul>
+
+      <h2 id="shots">界面截图参考</h2>
+      <figure class="shot">
+        <div class="frame"><img src="https://www.palantir.com/assets/xrfr7uokpv1b/78wvyHleBeagMLyjVKsIfv/0e727cb09ba7906b81de6be9dad20401/AI_1.jpg?quality=70&width=700&height=449&fit=crop" alt="AIP 边缘 AI 场景"></div>
+        <figcaption>AIP 在英国国防"AI at the Edge"场景。</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="frame"><img src="https://images.ctfassets.net/xrfr7uokpv1b/7jLMjBUvfk0aHDeJF822Ix/c9735e723be4a6763a81ead5e319ab58/utilities-chemicals.jpg" alt="AIP Now 行业解决方案"></div>
+        <figcaption>AIP Now 行业解决方案（Utilities &amp; Chemicals）。</figcaption>
+      </figure>
+
+      <h2 id="refs">参考资料</h2>
+      <div class="refs">
+        <ol>
+          <li><a href="https://www.palantir.com/platforms/aip/" target="_blank" rel="noopener">Palantir AIP 官方页面</a></li>
+          <li><a href="https://www.palantir.com/docs/foundry/aip/aip-features" target="_blank" rel="noopener">AIP Features 文档</a></li>
+          <li><a href="https://aip.palantir.com/" target="_blank" rel="noopener">AIP 专题站</a></li>
+        </ol>
+      </div>
+    </article>
+  </div>
+</main>
+<%- include('../../partials/footer') %>

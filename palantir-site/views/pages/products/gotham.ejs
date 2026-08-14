@@ -1,0 +1,77 @@
+<%- include('../../partials/head') %>
+<%- include('../../partials/header') %>
+<main>
+  <div class="container page">
+    <nav class="breadcrumb"><a href="/">首页</a><span>›</span><a href="/products/gotham">Palantir 产品</a><span>›</span>Gotham</nav>
+
+    <span class="kicker">Palantir · 国防情报</span>
+    <h1 style="margin:4px 0 6px;">Gotham</h1>
+    <p class="lead-para" style="color:var(--text-dim); max-width:760px;">面向国防与情报决策的"全球决策操作系统"——从太空到泥沼（space to mud）贯通杀伤链。</p>
+    <div class="meta-row">
+      <span class="tag accent">全源情报融合</span>
+      <span class="tag">sensor-to-shooter</span>
+      <span class="tag">边缘部署</span>
+    </div>
+
+    <div class="toc">
+      <h4>本页内容</h4>
+      <ol>
+        <li><a href="#what">是什么</a></li>
+        <li><a href="#customers">目标客户与场景</a></li>
+        <li><a href="#arch">技术特性与架构</a></li>
+        <li><a href="#capabilities">主要能力</a></li>
+        <li><a href="#shots">界面截图参考</a></li>
+        <li><a href="#refs">参考资料</a></li>
+      </ol>
+    </div>
+
+    <article class="article">
+      <h2 id="what">是什么</h2>
+      <p>Palantir Gotham 是面向国防与情报决策的"全球决策操作系统"。它将多源情报、传感器、效应器与 AI 融合，从太空到泥沼贯通"杀伤链"（kill chain），支持目标识别、传感器自主任务、效应器配对，使作战人员获得态势感知与决策优势。Gotham 自 2008 年起为美国情报界与国防部的反恐分析师所用。</p>
+
+      <h2 id="customers">目标客户与场景</h2>
+      <ul>
+        <li><strong>客户</strong>：美国陆军、海军、空军、太空军、海军陆战队、CIA、英国皇家海军、英国陆军（Army Vantage）、乌克兰军方、以色列国防军、北约盟军。</li>
+        <li><strong>场景</strong>：多域情报融合、目标识别与打击决策、传感器到效应器闭环、战场指挥控制、反恐、人道救援、作战训练与演习。</li>
+      </ul>
+
+      <h2 id="arch">技术特性与架构</h2>
+      <table>
+        <tr><th>能力</th><th>说明</th></tr>
+        <tr><td>AI 驱动杀伤链</td><td>将目标识别与效应器配对以"负责任地"集成</td></tr>
+        <tr><td>自主传感器任务编排</td><td>基于 AI 规则或人在环（human-in-the-loop）对无人机、卫星等下达任务</td></tr>
+        <tr><td>混合现实作战中心</td><td>将任意碉堡或前哨变为指挥中心</td></tr>
+        <tr><td>边缘部署</td><td>从作战中心到战术边缘均可使用</td></tr>
+        <tr><td>共享本体</td><td>与 Foundry/AIP 共享 Ontology 框架</td></tr>
+      </table>
+
+      <h2 id="capabilities">主要能力</h2>
+      <ul>
+        <li><strong>Decision dominance from space to mud</strong>：从太空到地面的决策优势。</li>
+        <li><strong>Ops Center anywhere</strong>：随时随地的指挥中心。</li>
+        <li><strong>AI-driven combat superiority</strong>：AI 驱动的作战优势。</li>
+        <li>支撑 Maven Smart System、TITAN 等国防方案的底层平台。</li>
+      </ul>
+
+      <h2 id="shots">界面截图参考</h2>
+      <figure class="shot">
+        <div class="frame"><img src="https://www.palantir.com/assets/xrfr7uokpv1b/7snYux8j577PhtKJMt2Ef9/62f60c69de2047af1ef6b0956ab92173/Op_intel_3.jpg?quality=70&width=700&height=467&fit=crop" alt="Gotham 作战情报场景"></div>
+        <figcaption>Gotham 在英国国防 operational intelligence 场景。</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="frame"><img src="https://www.palantir.com/assets/xrfr7uokpv1b/6hBmX6Gjjo9Je3vgg7hnWW/48a6170911e322a2ead4da4cacea0959/45102198.jpg?quality=70&width=700&height=475&fit=crop" alt="Gotham 空间域/卫星数据操作"></div>
+        <figcaption>Gotham 空间域与卫星数据操作（MetaConstellation）。</figcaption>
+      </figure>
+
+      <h2 id="refs">参考资料</h2>
+      <div class="refs">
+        <ol>
+          <li><a href="https://www.palantir.com/platforms/gotham/" target="_blank" rel="noopener">Palantir Gotham 官方页面</a></li>
+          <li><a href="https://www.palantir.com/offerings/defense/" target="_blank" rel="noopener">Palantir Defense 解决方案</a></li>
+          <li><a href="https://www.palantir.com/uk/defence/" target="_blank" rel="noopener">Palantir UK Defence</a></li>
+        </ol>
+      </div>
+    </article>
+  </div>
+</main>
+<%- include('../../partials/footer') %>

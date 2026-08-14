@@ -1,0 +1,73 @@
+<%- include('../../partials/head') %>
+<%- include('../../partials/header') %>
+<main>
+  <div class="container page">
+    <nav class="breadcrumb"><a href="/">首页</a><span>›</span><a href="/products/apollo">Palantir 产品</a><span>›</span>Apollo</nav>
+
+    <span class="kicker">Palantir · 交付运营</span>
+    <h1 style="margin:4px 0 6px;">Apollo</h1>
+    <p class="lead-para" style="color:var(--text-dim); max-width:760px;">智能持续交付与运营平台——让 Foundry/AIP 在多云、混合云、气隙与边缘环境中安全运行。</p>
+    <div class="meta-row">
+      <span class="tag accent">Run Anywhere</span>
+      <span class="tag">DevSecOps</span>
+      <span class="tag">IL6 合规</span>
+    </div>
+
+    <div class="toc">
+      <h4>本页内容</h4>
+      <ol>
+        <li><a href="#what">是什么</a></li>
+        <li><a href="#customers">目标客户与场景</a></li>
+        <li><a href="#arch">技术特性与架构</a></li>
+        <li><a href="#capabilities">主要能力</a></li>
+        <li><a href="#shots">界面截图参考</a></li>
+        <li><a href="#refs">参考资料</a></li>
+      </ol>
+    </div>
+
+    <article class="article">
+      <h2 id="what">是什么</h2>
+      <p>Palantir Apollo 是面向"超越界限的软件部署"的智能持续交付与运营平台。它解决 Foundry、AIP 及客户软件在多云、混合云、Private SaaS、气隙（airgapped）与边缘环境中"如何安全、自动、可靠地部署、监控、修复与合规"的问题。Apollo 自身管理 Palantir 平台的底层基础设施，是 Foundry/AIP 的"运行层"。</p>
+
+      <h2 id="customers">目标客户与场景</h2>
+      <ul>
+        <li><strong>客户</strong>：需要将软件部署到多云、本地、气隙、边缘的 SaaS 提供商、政府机构、国防单位、商业 IT 与 DevOps 团队（典型如 Cisco Government Solutions）。</li>
+        <li><strong>场景</strong>：将 Palantir 自身产品部署到客户最严格的环境（IL6 级别安全、气隙网络、战术边缘）；为软件供应商提供"Hard-to-reach customer environments"的 SaaS 交付能力。</li>
+      </ul>
+
+      <h2 id="arch">技术特性与架构</h2>
+      <table>
+        <tr><th>能力</th><th>说明</th></tr>
+        <tr><td>Software Control Center + Auto-discovery Agent</td><td>数小时内自动发现并绘制软件部署全貌，实时健康监控</td></tr>
+        <tr><td>Autonomous Deployment</td><td>基于约束的部署、release channels、canary 分析、SLO 自动裁决、自动回滚与召回</td></tr>
+        <tr><td>Day 2 Operations</td><td>持续漏洞扫描、SBOM 集成、SLO 定义、智能审批策略</td></tr>
+        <tr><td>云中立</td><td>不绑定云厂商，可在 AWS、Azure、GCP、Outposts、私有云、本地、气隙、加固环境部署同一套软件</td></tr>
+        <tr><td>SecOps</td><td>安全与合规内建为默认（security by default）</td></tr>
+      </table>
+
+      <h2 id="capabilities">主要能力</h2>
+      <ul>
+        <li><strong>Run Anywhere</strong>：一套工具覆盖多云、本地、Private SaaS、气隙、边缘。</li>
+        <li>与现有 DevSecOps 工具链集成，不替换既有功能。</li>
+        <li>改善 DORA 指标：部署频率提升 25x、变更前置时间 &lt; 5 分钟、恢复时间 &lt; 5 分钟、变更失败率 &lt; 5%（Palantir 内部测试数据，实际效果因人而异）。</li>
+        <li>轻量级 Apollo agent，可适配小型边缘设备。</li>
+      </ul>
+
+      <h2 id="shots">界面截图参考</h2>
+      <figure class="shot">
+        <div class="frame"><img src="https://www.palantir.com/assets/xrfr7uokpv1b/3bDdvNgEmd33v8aqL8oBBE/07de6240dfa1d32b4e8669b150ce0612/HMS_PWLS.jpg?quality=70&width=700&height=467&fit=crop" alt="Apollo 持续交付（HMS PWLS 场景）"></div>
+        <figcaption>Apollo 在英国国防 HMS 持续交付场景。</figcaption>
+      </figure>
+
+      <h2 id="refs">参考资料</h2>
+      <div class="refs">
+        <ol>
+          <li><a href="https://www.palantir.com/platforms/apollo/" target="_blank" rel="noopener">Palantir Apollo 官方页面</a></li>
+          <li><a href="https://www.palantir.com/platforms/apollo/product/" target="_blank" rel="noopener">Apollo Product</a></li>
+          <li><a href="https://www.palantir.com/platforms/apollo/solutions/" target="_blank" rel="noopener">Apollo Solutions</a></li>
+        </ol>
+      </div>
+    </article>
+  </div>
+</main>
+<%- include('../../partials/footer') %>

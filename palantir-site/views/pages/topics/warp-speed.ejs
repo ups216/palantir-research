@@ -1,0 +1,119 @@
+<%- include('../../partials/head') %>
+<%- include('../../partials/header') %>
+<main>
+  <div class="container page">
+    <nav class="breadcrumb"><a href="/">首页</a><span>›</span>专题研究<span>›</span>Warp Speed：非侵入式现代化</nav>
+
+    <span class="kicker">专题研究 · 扩展解读</span>
+    <h1 style="margin:4px 0 6px;">Warp Speed：非侵入式现代化</h1>
+    <p class="lead-para" style="color:var(--text-dim); max-width:780px;">保留遗留系统不动，在其之上叠加语义层与运营层——而非推倒重来。</p>
+    <div class="meta-row">
+      <span class="tag accent">非侵入式</span>
+      <span class="tag">Foundry Container Engine</span>
+      <span class="tag">本体驱动</span>
+    </div>
+
+    <div class="toc">
+      <h4>本页内容</h4>
+      <ol>
+        <li><a href="#what">Warp Speed 是什么</a></li>
+        <li><a href="#concept">非侵入式现代化的概念</a></li>
+        <li><a href="#compare">与推倒重来的区别</a></li>
+        <li><a href="#tech">技术路径：本体、Foundry、Apollo</a></li>
+        <li><a href="#refs">参考资料</a></li>
+      </ol>
+    </div>
+
+    <article class="article">
+      <h2 id="what">Warp Speed 是什么</h2>
+      <p><strong>Warp Speed</strong> 是 Palantir 面向制造业的"操作系统"（Manufacturing OS），定位为"美国再工业化"（American Reindustrialization）的软件基础设施。其官方定义："一个 AI 原生、本体驱动（ontology-driven）的制造执行系统，提供近实时的可视化、可追溯性和决策能力，覆盖生产的每一个阶段。"</p>
+      <blockquote>官方口号："Warp Speed is the manufacturing OS that adapts to your business—not the other way around."（适应你的业务，而非让业务适应它）<br>强调"Build on top of any system you use today"（在你今天使用的任何系统之上构建）。</blockquote>
+      <p><strong>典型客户与场景</strong>（公开案例）：Boeing（国防与航天工厂）、Lear Corporation（汽车制造，五年合作扩展）、Anduril（自主飞行器/船舶）、L3Harris（MRPSpeed）、Ursa Major（高超音速发动机制造）、SNC、Saronic（自主海事）、Epirus、The Nuclear Company（核能建设 NOS 平台）、BlueForge Alliance（Warp Speed for Warships）。</p>
+
+      <h2 id="concept">"非侵入式现代化"的概念</h2>
+      <p><strong>核心理念</strong>：保留遗留系统不动，在其之上叠加语义层/运营层，而不是推倒重来（rip-and-replace）。</p>
+      <p>Palantir 官方在 Foundry Container Engine（FCE）的博客中明确阐述了这一方法论：</p>
+      <blockquote>"Code that is decades old is not inherently bad. On the contrary, it's been battle-tested over decades... Yet re-writing decades of work and millions of lines of code to try to modernize just isn't feasible."（几十年前的代码本身并不差——它们经过数十年的实战检验……但重写数十年的工作和数百万行代码来现代化是不可行的。）</blockquote>
+
+      <h3>传统 rip-and-replace 的问题</h3>
+      <ul>
+        <li>多年 roadmap，关键系统可能长期下线。</li>
+        <li>高风险：FAA 航班软件一个文件替换失败就导致全国航班停飞。</li>
+        <li>遗留逻辑往往包含深度领域专家知识，重写会丢失。</li>
+      </ul>
+
+      <h3>Palantir 的非侵入式路径——Foundry Container Engine (FCE)</h3>
+      <ul>
+        <li>把容器化的遗留代码直接跑在 Foundry 中（类比 AWS Lambda 抽象硬件，FCE 抽象遗留代码的集成）。</li>
+        <li>"Lift and shift logic to Foundry and make it 100x more valuable"。</li>
+        <li>选择性弃用（selectively deprecate）遗留组件，而不破坏数据源、本体和动作。</li>
+        <li>模块化、互操作：遗留模型可与流式管道、API 推理、自动扩缩容结合。</li>
+      </ul>
+
+      <h3>FCE Day 1 收益（官方）</h3>
+      <ol>
+        <li><strong>安全且增量地现代化</strong>：关键系统继续运行，旧组件弃用不会造成损害。</li>
+        <li><strong>按需扩缩容的基础设施</strong>。</li>
+        <li><strong>灵活性和互操作性</strong>：无缝添加新的数据馈送、流程、对象、schema 和接口。</li>
+        <li><strong>安全协作</strong>：内置访问控制。</li>
+        <li><strong>现代化动态 UI</strong>：低代码/无代码工具快速构建决策应用。</li>
+      </ol>
+
+      <h2 id="compare">与推倒重来（rip-and-replace）的区别</h2>
+      <div class="table-wrap">
+      <table>
+        <tr><th>维度</th><th>推倒重来（Rip-and-Replace）</th><th>Palantir 非侵入式现代化</th></tr>
+        <tr><td>遗留系统</td><td>完全替换、重写</td><td>保留运行，容器化集成</td></tr>
+        <tr><td>风险</td><td>高（多年项目，关键系统可能下线）</td><td>低（增量、关键系统持续运行）</td></tr>
+        <tr><td>时间</td><td>以年为单位</td><td>增量交付，Day 1 即有价值</td></tr>
+        <tr><td>领域知识</td><td>重写时易丢失</td><td>保留在容器化的遗留逻辑中</td></tr>
+        <tr><td>数据源</td><td>需大规模迁移</td><td>通过本体语义层连接，不迁移</td></tr>
+        <tr><td>弃用策略</td><td>一次性切换</td><td>选择性、渐进式弃用</td></tr>
+        <tr><td>协作</td><td>封闭黑盒</td><td>通过 API 安全民主化</td></tr>
+      </table>
+      </div>
+
+      <h2 id="tech">技术路径：Ontology、Foundry、Apollo</h2>
+      <h3>（1）Ontology（本体）——语义与运营核心</h3>
+      <blockquote>"The Ontology is the system at the heart of Palantir's architecture. The Ontology is designed to represent the complex, interconnected decisions of an enterprise, not simply the data."</blockquote>
+      <p>本体通过四重集成建模决策：<strong>数据（Data）+ 逻辑（Logic）+ 动作（Action）+ 安全（Security）</strong>：</p>
+      <ul>
+        <li><strong>数据</strong>：从 ERP、CRM、传感器、文档库等所有来源流入，统一为对象、属性、链接。</li>
+        <li><strong>动作</strong>：从简单事务到多步骤回写操作，可实时写回运营和边缘系统。</li>
+        <li><strong>逻辑</strong>：业务规则、ML 模型、LLM 函数、多步编排。</li>
+        <li><strong>安全</strong>：细粒度权限（行/列级、对象级），覆盖数万人类用户和 AI agent。</li>
+      </ul>
+      <p>本体由三部分组成：<strong>Language</strong>（建模语义对象、链接、属性、动作、自动化逻辑）+ <strong>Engine</strong>（模块化读架构 SQL/实时订阅 + 可扩展写架构 事务/批/流/CDC 低延迟镜像）+ <strong>Toolchain</strong>（Ontology SDK + DevOps 工具链）。</p>
+
+      <h3>（2）Foundry——数据与本体平台</h3>
+      <p>Foundry 是承载本体的数据操作系统，Warp Speed 即构建在 Foundry 之上。提供数据集成管道、本体的运行时环境、Workshop（低代码应用构建）、Quiver（复杂分析）、Object Explorer、AIP。</p>
+
+      <h3>（3）Apollo——持续部署平台</h3>
+      <p>Apollo 是 Palantir 的企业级持续交付与部署平台，解决"软件如何在各种极端环境下运行"：</p>
+      <ul>
+        <li>支持部署到：AWS、Azure、GCP、AWS Outposts、私有云、本地、混合云、气隙网络（airgapped）、加固环境（ruggedized）、边缘。</li>
+        <li>自动发现 + 软件控制中心。</li>
+        <li>自主部署（编码 SLA 和约束，Apollo 自动保持一切最新和健康）。</li>
+        <li>安全合规作为默认（SecOps）。</li>
+      </ul>
+      <div class="infobox tip">
+        <h4>核心理念</h4>
+        <p style="margin:0">软件不能只在云上跑，还要在隔离网、边缘节点、军方环境、医院内网、工厂机房里跑，并且不停升级。这正是非侵入式现代化能落地到任何现场的运行底座。</p>
+      </div>
+
+      <h2 id="refs">参考资料</h2>
+      <div class="refs">
+        <ol>
+          <li><a href="https://www.palantir.com/warpspeed/" target="_blank" rel="noopener">Palantir Warp Speed 官方页面</a></li>
+          <li><a href="https://blog.palantir.com/safely-modernize-legacy-systems-with-palantir-foundry-container-engine-fce-d8900464da7c" target="_blank" rel="noopener">Foundry Container Engine (FCE) 博客</a></li>
+          <li><a href="https://www.palantir.com/docs/foundry/architecture-center/ontology-system" target="_blank" rel="noopener">Foundry Ontology 架构文档</a></li>
+          <li><a href="https://www.palantir.com/platforms/apollo/" target="_blank" rel="noopener">Palantir Apollo</a></li>
+          <li><a href="https://www.businesswire.com/news/home/20250904889554/en/Palantir-and-Lear-Announce-Five-Year-Partnership-Expansion-to-Accelerate-Automotive-Technology-Transformation" target="_blank" rel="noopener">Lear 五年合作扩展公告</a></li>
+          <li><a href="https://ursamajor.com/media/blog/how-ursa-major-and-palantir-are-solving-manufacturing-challenges-at-hypersonic-speeds/" target="_blank" rel="noopener">Ursa Major 高超音速制造案例</a></li>
+          <li><a href="https://www.businesswire.com/news/home/20250702113396/en/BlueForge-Alliance-and-Palantir-Launch-Warp-Speed-for-Warships-to-Digitally-Transform-the-U.S.-Maritime-Industrial-Base" target="_blank" rel="noopener">BlueForge Warp Speed for Warships</a></li>
+        </ol>
+      </div>
+    </article>
+  </div>
+</main>
+<%- include('../../partials/footer') %>
